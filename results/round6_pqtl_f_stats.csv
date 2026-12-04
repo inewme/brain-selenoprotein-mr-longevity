@@ -1,0 +1,4 @@
+protein,snp,source,dataset,accession,b_exp,se_exp,f_stat,cis_window,note
+SELENOP,rs4315928,UKB-PPP_Sun2023,prot-a,prot-a-1542,0.0987575,0.0070558917,196.3,+/-1 Mb SELENOP,clumped r2<0.01; single-IV Wald
+TXNRD1,rs7138318,UKB-PPP_Sun2023,prot-a,prot-a-1542,0.0423168,0.006586406,41.3,+/-1 Mb TXNRD1,clumped r2<0.01; single-IV Wald
+GPX1,rs11130203,Western2025,GCST90422750,GCST90422750,-0.27782,0.0260282,113.9,+/-1 Mb GPX1,clumped r2<0.01; single-IV Wald; n=2597

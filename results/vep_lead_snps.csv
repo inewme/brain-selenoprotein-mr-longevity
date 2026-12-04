@@ -1,0 +1,4 @@
+rsid,region,pos_b37,variant_class,most_severe_consequence,consequence_terms_all,gene_canonical,biotype_canonical,sift_canonical,polyphen_canonical,regulatory,nearest
+rs2049227,Brain_Cerebellum,3:150346471,SNV,3_prime_UTR_variant,3_prime_UTR_variant;downstream_gene_variant,SELENOT,protein_coding,,,none,3_prime_UTR_variant
+rs113159855,Brain_Frontal_Cortex_BA9,3:150271287,SNV,intron_variant,NMD_transcript_variant;downstream_gene_variant;intron_variant;non_coding_transcript_variant,EIF2A,protein_coding,,,none,intron_variant
+rs10935815,Brain_Cerebellar_Hemisphere,3:150364102,SNV,intergenic_variant,intergenic_variant,,,,,none,intergenic_variant

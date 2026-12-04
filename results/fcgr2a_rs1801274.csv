@@ -1,0 +1,2 @@
+rsid,gene,consequence,amino_acids,codon,protein_position,sift,polyphen,clinvar,chr,pos,outcome_gcst008598_beta,outcome_gcst008598_se,ukbppp_in_sig_variants,ukbppp_beta,ukbppp_se,ukbppp_p,ukbppp_lead_rsid,ukbppp_lead_p,ukbppp_lead_is_rs1801274,outcome_gcst008598_p
+rs1801274,FCGR2A,missense_variant,H/P,cAt/cCt,167-167,tolerated,benign,,1,161479745,-0.0242,0.0191,1,0.26625,0.005560059,1.6688053938804e-308,rs114223473,1.9469396261938e-308,FALSE,0.20514967373026

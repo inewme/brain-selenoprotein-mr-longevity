@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <style>
+    .stage { fill:#ffffff; stroke:#2C3E50; stroke-width:2; rx:10; }
+    .stagehdr { fill:#2C3E50; color:#fff; font-weight:bold; }
+    .box { fill:#EAF2F8; stroke:#5D8AA8; stroke-width:1.4; rx:6; }
+    .boxtxt { font-size:14px; fill:#1B2631; }
+    .hdr { font-size:15px; font-weight:bold; fill:#ffffff; }
+    .title { font-size:20px; font-weight:bold; fill:#1B2631; }
+    .flow { stroke:#555; stroke-width:2; fill:none; marker-end:url(#arrow); }
+    .hl { fill:#FCF3CF; stroke:#B7950B; stroke-width:2; }
+    .hltxt { font-weight:bold; fill:#7D6608; }
+  </style>
+  <text x="700" y="34" text-anchor="middle" class="title">Multilevel Mendelian randomization framework linking brain selenium homeostasis to human longevity</text>
+
+  <!-- Column 1: Discovery -->
+  <rect x="30" y="70" width="300" height="640" class="stage" rx="10"/>
+  <rect x="30" y="70" width="300" height="40" class="stagehdr" rx="10"/>
+  <text x="180" y="96" text-anchor="middle" class="hdr">1 · Transcriptomic discovery</text>
+  <rect x="50" y="130" width="260" height="76" class="box"/>
+  <text x="60" y="150" class="boxtxt">Aging transcriptomics (limma + Stouffer)</text>
+  <text x="60" y="168" class="boxtxt">Brain GSE11882 (4 regions, 20–99 y)</text>
+  <text x="60" y="186" class="boxtxt">Blood GSE103232 · Skin GSE226189</text>
+  <rect x="50" y="220" width="260" height="58" class="box"/>
+  <text x="60" y="240" class="boxtxt">WGCNA modules (brain)</text>
+  <text x="60" y="258" class="boxtxt">turquoise −0.47 (OXPHOS) · yellow +0.39 (immune)</text>
+  <rect x="50" y="292" width="260" height="58" class="box"/>
+  <text x="60" y="312" class="boxtxt">Candidate pool: module hubs + DEGs</text>
+  <text x="60" y="330" class="boxtxt">→ two-sample MR (eQTLGen blood)</text>
+  <rect x="50" y="364" width="260" height="58" class="box"/>
+  <text x="60" y="384" class="boxtxt">Genome-wide screen (corrected)</text>
+  <text x="60" y="402" class="boxtxt">18,390 genes · body ±50 kb (window bug fixed)</text>
+  <rect x="50" y="436" width="260" height="96" class="hl"/>
+  <text x="60" y="460" class="boxtxt hltxt">Nomination: transcriptomic rationale</text>
+  <text x="60" y="478" class="boxtxt">SELENOT expr–age z = −6.02 (FDR 3.9e-8)</text>
+  <text x="60" y="496" class="boxtxt">screen: FDR = 0.91 — no nomination</text>
+  <rect x="50" y="546" width="260" height="70" class="box"/>
+  <text x="60" y="566" class="boxtxt">Blood MR + coloc gate (lesson)</text>
+  <text x="60" y="584" class="boxtxt">ATP2B1: MR+ · coloc uninformative</text>
+  <text x="60" y="602" class="boxtxt">(no outcome signal) → not candidate-grade</text>
+  <rect x="50" y="630" width="260" height="58" class="box"/>
+  <text x="60" y="650" class="boxtxt">Evidence tiering A/B/C</text>
+  <text x="60" y="668" class="boxtxt">MR + coloc joint gate rule</text>
+
+  <!-- Column 2: Brain MR -->
+  <rect x="380" y="70" width="300" height="640" class="stage" rx="10"/>
+  <rect x="380" y="70" width="300" height="40" class="stagehdr" rx="10"/>
+  <text x="530" y="96" text-anchor="middle" class="hdr">2 · Brain-region MR (discovery)</text>
+  <rect x="400" y="130" width="260" height="76" class="box"/>
+  <text x="410" y="150" class="boxtxt">Exposure: GTEx v8 signif cis-eQTL</text>
+  <text x="410" y="168" class="boxtxt">13 brain regions, clumped (1000G EUR,</text>
+  <text x="410" y="186" class="boxtxt">r2 &lt; 0.01, 10 Mb)</text>
+  <rect x="400" y="220" width="260" height="58" class="box"/>
+  <text x="410" y="240" class="boxtxt">Outcome A: GCST006699 mother's lifespan</text>
+  <text x="410" y="258" class="boxtxt">n = 246,941</text>
+  <rect x="400" y="292" width="260" height="58" class="box"/>
+  <text x="410" y="312" class="boxtxt">Outcome B: GCST008598 90th survival</text>
+  <text x="410" y="330" class="boxtxt">11,262 / 25,483 (local GRCh37)</text>
+  <rect x="400" y="364" width="260" height="96" class="hl"/>
+  <text x="410" y="388" class="boxtxt hltxt">SELENOT lead evidence chain (pruned)</text>
+  <text x="410" y="406" class="boxtxt hltxt">BA9 p = 0.0040 · CB p = 0.027 (Timmers)</text>
+  <text x="410" y="424" class="boxtxt">UKB father 0.0057 · combined 0.0085</text>
+  <text x="410" y="442" class="boxtxt">direction-consistent, nominal only</text>
+  <rect x="400" y="474" width="260" height="84" class="box"/>
+  <text x="410" y="494" class="boxtxt">Failure-mode demo (unpruned IVW, S2)</text>
+  <text x="410" y="512" class="boxtxt">SELENOT BA9 FDR 1.1e-15 · CB 5.7e-15</text>
+  <text x="410" y="530" class="boxtxt">NDUFA9 NAcc FDR 7.4e-8</text>
+  <text x="410" y="548" class="boxtxt">anticonservative — not evidence</text>
+  <rect x="400" y="572" width="260" height="56" class="box"/>
+  <text x="410" y="592" class="boxtxt">Sensitivity: LOO · PRESSO · Egger intercept</text>
+  <text x="410" y="610" class="boxtxt">caveat: cerebellar Egger int p = 0.011</text>
+  <rect x="400" y="636" width="260" height="70" class="box"/>
+  <text x="410" y="656" class="boxtxt">Brain coloc (17 datasets, signal-aware)</text>
+  <text x="410" y="674" class="boxtxt">SELENOT max PP.H4 = 0.166 → uninformative</text>
+  <text x="410" y="692" class="boxtxt">NDUFA9 BrainSeq DLPFC PP4 = 0.407</text>
+
+  <!-- Column 3: Replication -->
+  <rect x="730" y="70" width="300" height="640" class="stage" rx="10"/>
+  <rect x="730" y="70" width="300" height="40" class="stagehdr" rx="10"/>
+  <text x="880" y="96" text-anchor="middle" class="hdr">3 · Replication &amp; triangulation</text>
+  <rect x="750" y="130" width="260" height="96" class="hl"/>
+  <text x="760" y="152" class="boxtxt hltxt">Timmers 2019 (n = 1,012,240)</text>
+  <text x="760" y="172" class="boxtxt hltxt">pruned Wald: BA9 p = 0.0040 · CB 0.027</text>
+  <text x="760" y="190" class="boxtxt hltxt">CH p = 0.051 · MDE-adequate at BA9</text>
+  <text x="760" y="208" class="boxtxt hltxt">→ direction-consistent, nominal only</text>
+  <rect x="750" y="240" width="260" height="96" class="hl"/>
+  <text x="760" y="262" class="boxtxt hltxt">Pilling 2017 UKB — 3 parental axes</text>
+  <text x="760" y="282" class="boxtxt hltxt">father / mother / combined attained age</text>
+  <text x="760" y="300" class="boxtxt hltxt">pruned (nominal): father 0.0057 ·</text>
+  <text x="760" y="318" class="boxtxt hltxt">combined 0.0085 · mother 0.151 n.s.</text>
+  <rect x="750" y="350" width="260" height="70" class="box"/>
+  <text x="760" y="370" class="boxtxt">NDUFB3 pruned: 6/6 protective-direction</text>
+  <text x="760" y="388" class="boxtxt">(UKB CB father p = 0.026 · combined 0.038)</text>
+  <text x="760" y="406" class="boxtxt">NDUFA9 not replicated · NAAA axis-inconsistent</text>
+  <rect x="750" y="434" width="260" height="70" class="box"/>
+  <text x="760" y="454" class="boxtxt">Functional-site closure</text>
+  <text x="760" y="472" class="boxtxt">FCGR2A rs1801274: direct test p = 0.205,</text>
+  <text x="760" y="490" class="boxtxt">protein lead = rs114223473 → multi-site</text>
+  <rect x="750" y="518" width="260" height="80" class="box"/>
+  <text x="760" y="538" class="boxtxt">Final tiering (Fig 5 · SI S3)</text>
+  <text x="760" y="556" class="boxtxt">SELENOT A (lead) · NDUFA9 A−</text>
+  <text x="760" y="574" class="boxtxt">KALRN · NDUFB3 B− · others per-layer (SI S3)</text>
+  <rect x="750" y="612" width="260" height="76" class="box"/>
+  <text x="760" y="632" class="boxtxt">HPA v23 single-cell localization</text>
+  <text x="760" y="650" class="boxtxt">SELENOT: oligodendrocytes 85.4 &gt; astrocytes 37.4</text>
+  <text x="760" y="668" class="boxtxt">S100A/FCGR2A: blood myeloid origin</text>
+
+  <!-- Column 4: Mediation -->
+  <rect x="1080" y="70" width="290" height="640" class="stage" rx="10"/>
+  <rect x="1080" y="70" width="290" height="40" class="stagehdr" rx="10"/>
+  <text x="1225" y="96" text-anchor="middle" class="hdr">4 · Plasma selenium pQTL MR (nominal)</text>
+  <rect x="1100" y="130" width="250" height="76" class="box"/>
+  <text x="1110" y="150" class="boxtxt">UKB-PPP Olink (Sun 2023, n = 47,745)</text>
+  <text x="1110" y="168" class="boxtxt">SELENOP GCST90470565 (387 MB)</text>
+  <text x="1110" y="186" class="boxtxt">TXNRD1 GCST90470994 (387 MB)</text>
+  <rect x="1100" y="220" width="250" height="76" class="box"/>
+  <text x="1110" y="240" class="boxtxt">cis ±1 Mb + 1000G clump (r2 &lt; 0.01)</text>
+  <text x="1110" y="258" class="boxtxt">SELENOP: 2 independent signals</text>
+  <text x="1110" y="276" class="boxtxt">TXNRD1: 1 signal (64 rare top SNP dropped)</text>
+  <rect x="1100" y="310" width="250" height="106" class="hl"/>
+  <text x="1110" y="332" class="boxtxt hltxt">SELENOP rs4315928 → mother lifespan</text>
+  <text x="1110" y="350" class="boxtxt hltxt">b = −0.080, p = 0.011 (nominal)</text>
+  <text x="1110" y="368" class="boxtxt hltxt">TXNRD1 → b = −0.167, p = 0.018 (nominal)</text>
+  <text x="1110" y="386" class="boxtxt">survival_90th: both n.s. · F 41–196</text>
+  <text x="1110" y="404" class="boxtxt">6 tests, BH-FDR within outcome</text>
+  <rect x="1100" y="430" width="250" height="90" class="box"/>
+  <text x="1110" y="450" class="boxtxt">Interpretation model (hypothesis)</text>
+  <text x="1110" y="468" class="boxtxt">Brain expression protective vs circulating</text>
+  <text x="1110" y="486" class="boxtxt">nominally adverse → fine-tuned selenium</text>
+  <text x="1110" y="504" class="boxtxt">homeostasis (U-curve compatible)</text>
+  <rect x="1100" y="534" width="250" height="86" class="box"/>
+  <text x="1110" y="554" class="boxtxt">Manuscript + figures</text>
+  <text x="1110" y="572" class="boxtxt">Fig 2 forest · Fig 3 triangulation/sensitivity</text>
+  <text x="1110" y="590" class="boxtxt">Fig 4 HPA + selenium pQTL · Fig 5 tier matrix</text>
+  <text x="1110" y="608" class="boxtxt">Aging Cell submission</text>
+  <rect x="1100" y="634" width="250" height="56" class="box"/>
+  <text x="1110" y="654" class="boxtxt">Wording audit: causal consistency /</text>
+  <text x="1110" y="672" class="boxtxt">coloc signal-aware / nominal only</text>
+
+  <!-- Flow arrows -->
+  <path class="flow" d="M330 480 L380 480"/>
+  <path class="flow" d="M680 480 L730 480"/>
+  <path class="flow" d="M1030 480 L1080 480"/>
+
+  <text x="700" y="800" text-anchor="middle" font-size="13" fill="#555">All summary statistics processed locally; public resources accessed rsid-level only. MR conclusions phrased as causal consistency, never confirmation.</text>
+  <text x="700" y="822" text-anchor="middle" font-size="13" fill="#555">Highlighted boxes = SELENOT lead evidence chain.</text>
+</svg>

@@ -1,0 +1,4 @@
+outcome,n_in_window,min_p,n_lt5e8
+GCST006699_mothers_age_at_death,8769,2.1e-05,0
+GCST008598_survival_90th,6557,0.000967,0
+timmers_parental_survival,6631,3.28e-06,0

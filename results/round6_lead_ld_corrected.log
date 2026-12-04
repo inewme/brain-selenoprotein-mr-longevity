@@ -1,0 +1,31 @@
+PLINK v1.90b7 64-bit (16 Jan 2023)
+Options in effect:
+  --bfile d:/code/bioinformatics/life/sl/data/ref/1000G_Phase3_plinkfiles/1000G_EUR_Phase3_plink/1000G.EUR.QC.3
+  --extract d:/code/bioinformatics/life/sl/results/round6_ld_snps_corrected.txt
+  --ld-window 999999
+  --ld-window-kb 300
+  --ld-window-r2 0
+  --out d:/code/bioinformatics/life/sl/results/round6_lead_ld_corrected
+  --r2
+
+Hostname: DESKTOP-AS09Q6V
+Working directory: D:\code\bioinformatics\life
+Start time: Thu Dec 03 22:53:23 2026
+
+Random number seed: 1796309603
+8101 MB RAM detected; reserving 4050 MB for main workspace.
+706350 variants loaded from .bim file.
+489 people (0 males, 0 females, 489 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+d:/code/bioinformatics/life/sl/results/round6_lead_ld_corrected.nosex .
+--extract: 39 variants remaining.
+Using up to 8 threads (change this with --threads).
+Before main variant filters, 489 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+39 variants and 489 people pass filters and QC.
+Note: No phenotypes present.
+--r2 to d:/code/bioinformatics/life/sl/results/round6_lead_ld_corrected.ld ...
+done.
+
+End time: Thu Dec 03 22:53:24 2026

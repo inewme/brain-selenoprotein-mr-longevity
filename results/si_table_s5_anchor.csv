@@ -1,0 +1,5 @@
+outcome,snp,effect_allele,other_allele,beta,se,eaf,note
+GCST006699,rs4420638,G,A,-0.0287514,0.00350993,0.191769,"G allele = shorter lifespan (APOE-e4 tag, literature anchor)"
+GCST006696,rs4420638,G,A,0.0424778,0.00278658,0.189808,"G allele = shorter lifespan (APOE-e4 tag, literature anchor)"
+GCST006697,rs4420638,G,A,0.046629,0.00285332,0.189789,"G allele = shorter lifespan (APOE-e4 tag, literature anchor)"
+GCST006701,rs4420638,G,A,0.027244,0.00277261,0.189808,"G allele = shorter lifespan (APOE-e4 tag, literature anchor)"

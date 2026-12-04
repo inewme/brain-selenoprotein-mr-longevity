@@ -1,0 +1,813 @@
+[
+  {
+    "transcript_consequences": [
+      {
+        "distance": 694,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "transcript_id": "ENST00000466234",
+        "biotype": "retained_intron",
+        "gene_id": "ENSG00000198843",
+        "hgnc_id": "HGNC:18136",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "SELENOT",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "gene_id": "ENSG00000198843",
+        "hgnc_id": "HGNC:18136",
+        "distance": 694,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "transcript_id": "ENST00000466234",
+        "biotype": "retained_intron",
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "SELENOT"
+      },
+      {
+        "gene_id": "ENSG00000198843",
+        "cdna_start": 1685,
+        "hgnc_id": "HGNC:18136",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "transcript_id": "ENST00000471696",
+        "biotype": "protein_coding",
+        "cdna_end": 1685,
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SELENOT",
+        "canonical": 1,
+        "strand": 1,
+        "impact": "MODIFIER"
+      },
+      {
+        "cdna_start": 1685,
+        "hgnc_id": "HGNC:18136",
+        "gene_id": "ENSG00000198843",
+        "transcript_id": "ENST00000471696",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_end": 1685,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "gene_symbol": "SELENOT",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "canonical": 1
+      },
+      {
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "SELENOT",
+        "hgnc_id": "HGNC:18136",
+        "cdna_start": 1935,
+        "gene_id": "ENSG00000198843",
+        "cdna_end": 1935,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000477889",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ]
+      },
+      {
+        "gene_symbol": "SELENOT",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000477889",
+        "cdna_end": 1935,
+        "gene_id": "ENSG00000198843",
+        "cdna_start": 1935,
+        "hgnc_id": "HGNC:18136"
+      },
+      {
+        "cdna_start": 1636,
+        "hgnc_id": "HGNC:18136",
+        "gene_id": "ENSG00000198843",
+        "cdna_end": 1636,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000480740",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "SELENOT"
+      },
+      {
+        "gene_id": "ENSG00000198843",
+        "cdna_start": 1636,
+        "hgnc_id": "HGNC:18136",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000480740",
+        "cdna_end": 1636,
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SELENOT",
+        "strand": 1,
+        "impact": "MODIFIER"
+      },
+      {
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "SELENOT",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "cdna_end": 1857,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000485923",
+        "gene_id": "ENSG00000198843",
+        "hgnc_id": "HGNC:18136",
+        "cdna_start": 1857
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "gene_symbol": "SELENOT",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "cdna_start": 1857,
+        "hgnc_id": "HGNC:18136",
+        "gene_id": "ENSG00000198843",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000485923",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_end": 1857
+      },
+      {
+        "gene_id": "ENSG00000198843",
+        "hgnc_id": "HGNC:18136",
+        "distance": 954,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000492132",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "SELENOT"
+      },
+      {
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "SELENOT",
+        "hgnc_id": "HGNC:18136",
+        "gene_id": "ENSG00000198843",
+        "distance": 954,
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000492132",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ]
+      },
+      {
+        "cdna_start": 1724,
+        "hgnc_id": "HGNC:18136",
+        "gene_id": "ENSG00000198843",
+        "cdna_end": 1724,
+        "transcript_id": "ENST00001143631",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "SELENOT"
+      },
+      {
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "SELENOT",
+        "hgnc_id": "HGNC:18136",
+        "cdna_start": 1724,
+        "gene_id": "ENSG00000198843",
+        "cdna_end": 1724,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001143631",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ]
+      }
+    ],
+    "colocated_variants": [
+      {
+        "frequencies": {
+          "C": {
+            "eas": 0.502,
+            "amr": 0.4063,
+            "gnomadg_eas": 0.4909,
+            "gnomadg_sas": 0.4306,
+            "gnomadg_asj": 0.3608,
+            "gnomadg_ami": 0.3304,
+            "af": 0.4285,
+            "eur": 0.3757,
+            "gnomadg_mid": 0.2637,
+            "gnomadg_afr": 0.3923,
+            "gnomadg_fin": 0.3489,
+            "afr": 0.4213,
+            "sas": 0.4325,
+            "gnomadg_nfe": 0.3561,
+            "gnomadg": 0.3738,
+            "gnomadg_remaining": 0.3648,
+            "gnomadg_amr": 0.3707
+          }
+        },
+        "id": "rs2049227",
+        "end": 150628684,
+        "start": 150628684,
+        "seq_region_name": "3",
+        "strand": 1,
+        "allele_string": "T/A/C"
+      }
+    ],
+    "allele_string": "T/A/C",
+    "seq_region_name": "3",
+    "input": "rs2049227",
+    "id": "rs2049227",
+    "most_severe_consequence": "3_prime_UTR_variant",
+    "assembly_name": "GRCh38",
+    "variant_class": "SNV",
+    "strand": 1,
+    "start": 150628684,
+    "end": 150628684
+  },
+  {
+    "strand": 1,
+    "start": 150553500,
+    "end": 150553500,
+    "variant_class": "SNV",
+    "assembly_name": "GRCh38",
+    "id": "rs113159855",
+    "input": "rs113159855",
+    "most_severe_consequence": "intron_variant",
+    "transcript_consequences": [
+      {
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "EIF2A",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000273435",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895"
+      },
+      {
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000406576",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254"
+      },
+      {
+        "impact": "MODIFIER",
+        "canonical": 1,
+        "strand": 1,
+        "gene_symbol": "EIF2A",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000460851",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "transcript_id": "ENST00000462221",
+        "flags": [
+          "cds_start_NF"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "biotype": "retained_intron",
+        "transcript_id": "ENST00000463863",
+        "consequence_terms": [
+          "intron_variant",
+          "non_coding_transcript_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant",
+          "non_coding_transcript_variant"
+        ],
+        "biotype": "retained_intron",
+        "transcript_id": "ENST00000469331"
+      },
+      {
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "distance": 617,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "transcript_id": "ENST00000473499",
+        "biotype": "retained_intron",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254"
+      },
+      {
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "transcript_id": "ENST00000474505",
+        "biotype": "retained_intron",
+        "consequence_terms": [
+          "intron_variant",
+          "non_coding_transcript_variant"
+        ]
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "EIF2A",
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000477551",
+        "flags": [
+          "cds_start_NF"
+        ],
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ]
+      },
+      {
+        "hgnc_id": "HGNC:10759",
+        "gene_id": "ENSG00000120742",
+        "transcript_id": "ENST00000479209",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_symbol": "SERP1"
+      },
+      {
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000482093",
+        "flags": [
+          "cds_end_NF"
+        ],
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A"
+      },
+      {
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000487799",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895"
+      },
+      {
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000490505",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "transcript_id": "ENST00000491195",
+        "biotype": "protein_coding_CDS_not_defined",
+        "consequence_terms": [
+          "intron_variant",
+          "non_coding_transcript_variant"
+        ],
+        "hgnc_id": "HGNC:10759",
+        "gene_id": "ENSG00000120742",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_symbol": "SERP1",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_symbol": "EIF2A",
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000494558",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ]
+      },
+      {
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000873826",
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000932187",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000932188"
+      },
+      {
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000952463",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000952464",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000952465",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00000981688",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1
+      },
+      {
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00001009498",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00001009499",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "hgnc_id": "HGNC:3254",
+        "gene_id": "ENSG00000144895",
+        "transcript_id": "ENST00001009500",
+        "biotype": "nonsense_mediated_decay",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "EIF2A",
+        "impact": "MODIFIER",
+        "strand": 1
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00001009501"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "transcript_id": "ENST00001009502",
+        "biotype": "nonsense_mediated_decay",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A"
+      },
+      {
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00001009503",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "gene_symbol": "EIF2A",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254",
+        "consequence_terms": [
+          "intron_variant",
+          "NMD_transcript_variant"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "transcript_id": "ENST00001009506"
+      },
+      {
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "EIF2A",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001144594",
+        "gene_id": "ENSG00000144895",
+        "hgnc_id": "HGNC:3254"
+      }
+    ],
+    "colocated_variants": [
+      {
+        "seq_region_name": "3",
+        "end": 150553500,
+        "start": 150553500,
+        "allele_string": "C/A",
+        "strand": 1,
+        "frequencies": {
+          "A": {
+            "sas": 0.1053,
+            "afr": 0.0068,
+            "gnomadg_fin": 0.1582,
+            "gnomadg_nfe": 0.16,
+            "gnomadg_amr": 0.1269,
+            "gnomadg_remaining": 0.09924,
+            "gnomadg": 0.1115,
+            "gnomadg_asj": 0.09395,
+            "gnomadg_sas": 0.09971,
+            "gnomadg_eas": 0.018,
+            "amr": 0.1254,
+            "eas": 0.0208,
+            "eur": 0.1561,
+            "af": 0.0753,
+            "gnomadg_ami": 0.1842,
+            "gnomadg_afr": 0.0284,
+            "gnomadg_mid": 0.05442
+          }
+        },
+        "id": "rs113159855"
+      }
+    ],
+    "seq_region_name": "3",
+    "allele_string": "C/A"
+  },
+  {
+    "most_severe_consequence": "intergenic_variant",
+    "id": "rs10935815",
+    "input": "rs10935815",
+    "intergenic_consequences": [
+      {
+        "variant_allele": "T",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intergenic_variant"
+        ]
+      }
+    ],
+    "allele_string": "C/T",
+    "seq_region_name": "3",
+    "colocated_variants": [
+      {
+        "frequencies": {
+          "T": {
+            "gnomadg_nfe": 0.3724,
+            "gnomadg": 0.4183,
+            "gnomadg_amr": 0.3998,
+            "gnomadg_remaining": 0.399,
+            "gnomadg_fin": 0.3913,
+            "afr": 0.5,
+            "sas": 0.4693,
+            "gnomadg_mid": 0.3231,
+            "gnomadg_afr": 0.4949,
+            "amr": 0.4251,
+            "eas": 0.5119,
+            "gnomadg_eas": 0.5043,
+            "gnomadg_sas": 0.4686,
+            "gnomadg_asj": 0.4014,
+            "gnomadg_ami": 0.3711,
+            "af": 0.4623,
+            "eur": 0.3817
+          }
+        },
+        "id": "rs10935815",
+        "seq_region_name": "3",
+        "end": 150646315,
+        "start": 150646315,
+        "allele_string": "C/T",
+        "strand": 1
+      }
+    ],
+    "end": 150646315,
+    "strand": 1,
+    "start": 150646315,
+    "variant_class": "SNV",
+    "assembly_name": "GRCh38"
+  }
+]
