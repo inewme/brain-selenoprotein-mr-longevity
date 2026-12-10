@@ -161,8 +161,8 @@ rows = [hdr]
 for cur, legacy, ensg, tier, tnote in GENES:
     p = pruned.get(cur, {"n": 0, "minp": None, "arg": ""})
     ra = sc_a.get(ensg); rt = sc_t.get(ensg)
-    sc_a_txt = "rank %s/18390, FDR %s" % (ra["rank"], "%.2g" % float(ra["fdr"])) if ra else "not graded"
-    sc_t_txt = "rank %s/18390, FDR %s" % (rt["rank"], "%.2g" % float(rt["fdr"])) if rt else "not graded"
+    sc_a_txt = "rank %s/18190, FDR %s" % (ra["rank"], "%.2g" % float(ra["fdr"])) if ra else "not graded"
+    sc_t_txt = "rank %s/18391, FDR %s" % (rt["rank"], "%.2g" % float(rt["fdr"])) if rt else "not graded"
     bc = brain_coloc.get(cur, [None, None])
     expr = EXPR_AGE_STATE.get(cur, "none (not replicated across the two brain cohorts)")
     pq = PQTL_STATE.get(cur, PQTL_FCGR2A if cur == "FCGR2A" else "none")

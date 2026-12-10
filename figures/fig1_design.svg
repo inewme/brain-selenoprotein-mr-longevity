@@ -33,7 +33,7 @@
   <text x="60" y="330" class="boxtxt">→ two-sample MR (eQTLGen blood)</text>
   <rect x="50" y="364" width="260" height="58" class="box"/>
   <text x="60" y="384" class="boxtxt">Genome-wide screen (corrected)</text>
-  <text x="60" y="402" class="boxtxt">18,390 genes · body ±50 kb (window bug fixed)</text>
+  <text x="60" y="402" class="boxtxt">18,190–18,391 tested genes · body ±50 kb (fixed)</text>
   <rect x="50" y="436" width="260" height="96" class="hl"/>
   <text x="60" y="460" class="boxtxt hltxt">Nomination: transcriptomic rationale</text>
   <text x="60" y="478" class="boxtxt">SELENOT expr–age z = −6.02 (FDR 3.9e-8)</text>
